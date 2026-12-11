@@ -1,0 +1,48 @@
+======================================================================
+ARTISTA vs GAIA - ANALISE ESTATISTICA
+======================================================================
+Participantes: 44   Julgamentos: 220
+Acertos totais: 135 (61.4%)
+
+[1] ANALISE NO NIVEL DO PARTICIPANTE (unidade independente = pessoa)
+Pontuacao media: 3.07 de 5 (DP 1.45; mediana 3)
+Teste t (media = 2,5): t(43) = 2.59, p = 0.0129; IC95% da media = [2.63; 3.51]
+Wilcoxon (mediana = 2,5): W = 289.0, p = 0.0144
+Tamanho de efeito (d de Cohen vs 2,5): 0.39
+Acertaram a maioria (>=3): 29/44 (65.9%); binomial p = 0.0488
+Distribuicao observada x esperada ao acaso (0..5 acertos):
+  observada: 2, 6, 7, 8, 14, 7
+  esperada : 1.4, 6.9, 13.7, 13.7, 6.9, 1.4
+Qui-quadrado de aderencia (0-1 | 2 | 3 | 4-5): X2(3) = 25.43, p = 0.0000
+
+[2] TAXA GLOBAL DE ACERTO COM BOOTSTRAP POR PARTICIPANTE
+Taxa global: 61.4%; IC95% bootstrap (10000 reamostragens) = [52.7%; 70.0%]
+p-valor bootstrap unilateral (H0: 50%): 0.0042
+
+[3] MODELO GEE (logistico, participante como cluster, correlacao intercambiavel)
+Probabilidade de acerto estimada: 61.4%; IC95% = [52.6%; 69.4%]; p = 0.0113
+Correlacao intraparticipante estimada (rho): 0.185
+
+[4] POR PERSONAGEM (44 respostas independentes cada) - binomial exato + Holm
+Personagem  Acertos    Taxa    IC95% (Clopper-Pearson)       p   p Holm
+Batman       30/44    68.2%      [ 52.4%;  81.4%]      0.023    0.113
+Kratos       26/44    59.1%      [ 43.2%;  73.7%]      0.291    0.874
+Mario        25/44    56.8%      [ 41.0%;  71.7%]      0.451    0.874
+Pikachu      26/44    59.1%      [ 43.2%;  73.7%]      0.291    0.874
+Sonic        28/44    63.6%      [ 47.8%;  77.6%]      0.096    0.385
+Diferenca entre personagens (Q de Cochran): Q(4) = 1.88, p = 0.7574
+
+[5] VIES DE POSICAO (escolha da 'Imagem A')
+Proporcao de escolhas 'A': 45.9% (GEE: 45.9%; IC95% [39.4%; 52.6%]; p = 0.2277)
+
+[6] POR DIA DE COLETA (pontuacao media por participante; Kruskal-Wallis)
+  2026-10-20: n = 18, media = 3.17, taxa = 63.3%
+  2026-10-21: n = 11, media = 2.91, taxa = 58.2%
+  2026-10-22: n =  8, media = 2.75, taxa = 55.0%
+  2026-10-23: n =  7, media = 3.43, taxa = 68.6%
+Kruskal-Wallis: H = 1.15, p = 0.7657
+
+[7] ANALISE DE SENSIBILIDADE - EXCLUINDO O PAR DO KRATOS
+Acertos: 109/176 (61.9%)
+Pontuacao media: 2.48 de 4; teste t (media = 2): t(43) = 2.34, p = 0.0242; IC95% = [2.07; 2.89]
+GEE: 61.9%; IC95% = [51.7%; 71.2%]; p = 0.0231
